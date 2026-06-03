@@ -1,6 +1,6 @@
 body{
     display: flex;
-    background: linear-gradient(rgb(192, 180, 112),rgba(92, 10, 10, 0.87),rgb(192, 180, 112));
+    background: linear-gradient(#213aa4,#4b61bd,#d87b88,#ffd6b6,#db7521);
     justify-content: column;
     padding: 3%;
 }
