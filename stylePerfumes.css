@@ -6,7 +6,7 @@ body{
 }
 .formid{
     display: flex;
-    border: px solid black;
+    border: px solid red;
     border-radius: 6%;
     justify-content: center;
     padding: 10px;
