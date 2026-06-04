@@ -2,33 +2,6 @@ body{
     display: flex;
     background: linear-gradient(#213aa4,#4b61bd,#d87b88,#ffd6b6,#db7521);
     justify-content: column;
-    padding: 3%;
-}
-.formid{
-    display: flex;
-    border: px solid red;
-    border-radius: 6%;
-    justify-content: center;
-    padding: 10px;
+    padding: 23.6%;
 }
 
-h2{
-    display: flex;
-    border: px solid black;
-    border-radius: 6%;
-    justify-content: column;
-    padding: 10px;
-}
-h1{
-    display: flex;
-    border-radius: 100%;
-    justify-content: center;
-    padding: 0px;
-}
-ul{
-    display: flex;
-    flex-direction: column;
-    border-radius: 6%;
-    justify-content: column;
-    padding: 10px;
-}
